@@ -6,7 +6,7 @@ require (
 	github.com/kevinburke/ssh_config v1.6.0
 	github.com/spf13/afero v1.16.1
 	github.com/stretchr/testify v1.12.1
-	golang.org/x/crypto v0.61.0
+	golang.org/x/crypto v0.62.0
 	golang.org/x/term v0.49.0
 )
 
